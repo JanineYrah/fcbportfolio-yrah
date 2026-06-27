@@ -1,0 +1,50 @@
+ <!-- type "open -a "Google Chrome" index.html" into the integrated terminal to open file in Google Chrome -->
+<!-- "!DOCTYPE html" informs the browser that the document type for this file is html -->
+<!DOCTYPE html>
+<!-- html tag tells us that information inside should be written in html; language is set in english -->
+<html lang="en">
+    <!-- head tag usually contains elements that cannot be seen on the web page; contains configuration/information about the website -->
+    <head>
+        <!-- meta tag contains metadata that the website is run on; mobile responsiveness -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- title tag is the title of the website as it appears in the tab screen -->
+        <title>Yrah | Web Developer Portfolio</title>
+
+        <link rel="stylesheet" href="./index.css">
+
+        <!-- Google font links -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Roboto&display=swap" rel="stylesheet">
+
+        <!-- Bootstrap link -->
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    </head>
+    <!-- body tag contains elements/components that will be visible on the website -->
+    <body>
+        <!-- div element is used to create a container in the web page; used to group elements -->
+            <!-- class container is an attribute ==> additional properties added to elements -->
+        <div class = "container-fluid">
+            <!-- section is like div, but it's semantic html ==> clearly describes meaning to developer and browser, unlike div -->
+                <!-- id is like a unique attribute; no other id will have the same name as "landing" -->
+            <section id = "landing" class = "text-center mt-5">
+                <h1>Full Stack Web Developer</h1>
+                <p>Hi! My name is <strong>Yrah</strong> and I love building things from scratch.</p>
+                <img src = "./images/Yrah.JPG" id = "profile" class = "img-fluid">
+                <a href = "mailto:b2027jytolentino@pshs.edu.ph" class = "btn-btn-primary"><button>Let's work together!</button></a>
+            </section>
+        </div>
+
+        <footer class = "fixed-bottom">
+            <a href = "https://www.facebook.com/janineyrah.tolentino.5" target = "_blank"><i class = "fa-brands fa-facebook" id ="icon"></i></a>
+            <a href = "https://zuitt.co/?referral=2402-org-ali" target = "_blank"><i class = "fa-solid fa-globe" id ="icon"></i></a>
+            <a href = "https://www.instagram.com/yrahyeonra/" target = "_blank"><i class = "fa-brands fa-instagram" id ="icon"></i></a>
+        </footer>
+        <script src="https://kit.fontawesome.com/2d85087e19.js" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    </body>
+</html>
